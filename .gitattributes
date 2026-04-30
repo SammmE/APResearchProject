@@ -1,0 +1,7 @@
+# AP Research data artifacts stored with Git LFS.
+*.db filter=lfs diff=lfs merge=lfs -text
+*.sqlite filter=lfs diff=lfs merge=lfs -text
+*.sqlite3 filter=lfs diff=lfs merge=lfs -text
+csv_export/*.csv filter=lfs diff=lfs merge=lfs -text
+judge_batch*.jsonl filter=lfs diff=lfs merge=lfs -text
+batches_complete/*.jsonl filter=lfs diff=lfs merge=lfs -text

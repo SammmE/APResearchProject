@@ -1,0 +1,54 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging/build output
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+!data.db
+
+# Generated logs and batch artifacts
+*.log
+judge_batch*.jsonl
+batches_complete/
+!judge_batch*.jsonl
+!batches_complete/
+!batches_complete/*.jsonl
+
+# Exported/generated analysis artifacts
+csv_export/
+!csv_export/
+!csv_export/*.csv
+csv_export/*.lnk
+results/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
